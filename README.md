@@ -1,6 +1,6 @@
 # SWGOH Mod Audit
 
-Audit local des mods equipes SWGOH pour l'ally code `289884932`.
+Audit local des mods equipes SWGOH a partir de l'ally code fourni par l'utilisateur.
 
 Le script tente les sources dans cet ordre :
 
@@ -12,12 +12,12 @@ Le script tente les sources dans cet ordre :
 Le fichier produit par defaut est :
 
 ```powershell
-swgoh_mod_audit_289884932.xlsx
+swgoh_mod_audit_<ALLY_CODE>.xlsx
 ```
 
 ## Installation
 
-Depuis `C:\Users\Raph0uX\Python\SWGOH_Mod_Audit` :
+Depuis le dossier du projet clone :
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -34,13 +34,13 @@ Il faut aussi lancer le service `swgoh-comlink` localement pour utiliser la sour
 ## Lancer l'audit
 
 ```powershell
-python .\swgoh_mod_audit.py
+python .\swgoh_mod_audit.py --ally-code 123456789
 ```
 
 Avec un chemin de sortie explicite :
 
 ```powershell
-python .\swgoh_mod_audit.py --output .\swgoh_mod_audit_289884932.xlsx
+python .\swgoh_mod_audit.py --ally-code 123456789 --output .\swgoh_mod_audit_123456789.xlsx
 ```
 
 Sans reseau, uniquement a partir d'un export local :
@@ -93,13 +93,13 @@ La release `4.4.1` a ete testee mais n'a pas demarre sur cette machine a cause d
 Pour relancer Comlink manuellement :
 
 ```powershell
-cd C:\Users\Raph0uX\Python\SWGOH_Mod_Audit\comlink
+cd comlink
 .\swgoh-comlink-4.4.0.exe -n "SWGOH Mod Audit"
 ```
 
 Puis, dans une autre fenetre PowerShell :
 
 ```powershell
-cd C:\Users\Raph0uX\Python\SWGOH_Mod_Audit
-python .\swgoh_mod_audit.py
+cd swgoh-mod-audit
+python .\swgoh_mod_audit.py --ally-code 123456789
 ```

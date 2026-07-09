@@ -16,7 +16,7 @@ import pandas as pd
 import requests
 from bs4 import BeautifulSoup
 
-ALLY_CODE_DEFAULT = "289884932"
+ALLY_CODE_DEFAULT = ""
 PROJECT_DIR = Path(__file__).resolve().parent
 DEFAULT_EXPORT_DIR = PROJECT_DIR / "data_exports"
 MOD_META_URL = "https://swgoh.gg/stats/mod-meta-report/"
@@ -1122,8 +1122,11 @@ def build_assumptions(fetch_result: FetchResult, meta_source: str, characters: l
 
 
 def process_audit(args: argparse.Namespace) -> Path:
-    ally = str(args.ally_code).replace("-", "").replace(" ", "")
-    output = Path(args.output) if args.output else PROJECT_DIR / f"swgoh_mod_audit_{ally}.xlsx"
+    ally = str(args.ally_code or "").replace("-", "").replace(" ", "")
+    if not ally and not args.input_json and not args.no_network:
+        raise SystemExit("Missing --ally-code. Example: python .\\swgoh_mod_audit.py --ally-code 123456789")
+    output_suffix = ally or "local_export"
+    output = Path(args.output) if args.output else PROJECT_DIR / f"swgoh_mod_audit_{output_suffix}.xlsx"
     fetch_result = fetch_roster_data(ally, args.comlink_url, Path(args.input_json) if args.input_json else None, Path(args.export_dir), args.no_network)
     metadata = fetch_character_metadata(args.no_network)
     characters = fetch_mod_data(fetch_result, metadata)
@@ -1140,7 +1143,7 @@ def process_audit(args: argparse.Namespace) -> Path:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Generate a SWGOH equipped-mod audit Excel workbook.")
-    parser.add_argument("--ally-code", default=ALLY_CODE_DEFAULT)
+    parser.add_argument("--ally-code", default=ALLY_CODE_DEFAULT, help="SWGOH ally code, required unless using --input-json or --no-network local exports")
     parser.add_argument("--output", default=None)
     parser.add_argument("--export-dir", default=str(DEFAULT_EXPORT_DIR))
     parser.add_argument("--input-json", default=None)
