@@ -84,6 +84,219 @@ BASE_ID_TO_NAME = {
     "FENNECSHAND": "Fennec Shand",
 }
 
+
+DISPLAY_NAME_OVERRIDES = {
+    **BASE_ID_TO_NAME,
+    "4LOM": "4-LOM",
+    "50RT": "50R-T",
+    "AAYLASECURA": "Aayla Secura",
+    "ADMINISTRATORLANDO": "Lando Calrissian",
+    "ADMIRALACKBAR": "Admiral Ackbar",
+    "ADMIRALRADDUS": "Admiral Raddus",
+    "AHSOKATANO": "Ahsoka Tano",
+    "AMILYNHOLDO": "Amilyn Holdo",
+    "ANAKINKNIGHT": "Jedi Knight Anakin",
+    "ARCTROOPER501ST": "501st Arc Trooper",
+    "ASAJVENTRESS": "Asajj Ventress",
+    "AURRA_SING": "Aurra Sing",
+    "B1BATTLEDROIDV2": "B1 Battle Droid",
+    "B2SUPERBATTLEDROID": "B2 Super Battle Droid",
+    "BADBATCHECHO": "Echo (Bad Batch)",
+    "BADBATCHHUNTER": "Hunter",
+    "BADBATCHOMEGA": "Omega",
+    "BADBATCHTECH": "Tech",
+    "BADBATCHWRECKER": "Wrecker",
+    "BARRISSOFFEE": "Barriss Offee",
+    "BASTILASHAN": "Bastila Shan",
+    "BASTILASHANDARK": "Bastila Shan (Fallen)",
+    "BAZEMALBUS": "Baze Malbus",
+    "BIGGSDARKLIGHTER": "Biggs Darklighter",
+    "BOBAFETT": "Boba Fett",
+    "BOBAFETTSCION": "Boba Fett, Scion of Jango",
+    "BODHIROOK": "Bodhi Rook",
+    "BOKATAN": "Bo-Katan Kryze",
+    "BOSSK": "Bossk",
+    "BOSSNASS": "Boss Nass",
+    "BOUSHH": "Boushh (Leia Organa)",
+    "CADBANE": "Cad Bane",
+    "CALKESTIS": "Cal Kestis",
+    "CANDEROUSORDO": "Canderous Ordo",
+    "CAPTAINDROGAN": "Captain Drogan",
+    "CAPTAINENOCH": "Captain Enoch",
+    "CAPTAINREX": "Captain Rex",
+    "CAPTAINTARPALS": "Captain Tarpals",
+    "CARADUNE": "Cara Dune",
+    "CARSONTEVA": "Carson Teva",
+    "CARTHONASI": "Carth Onasi",
+    "CASSIANANDOR": "Cassian Andor",
+    "CC2224": "CC-2224 Cody",
+    "CEREJUNDA": "Cere Junda",
+    "CHEWBACCALEGENDARY": "Chewbacca",
+    "CHIEFCHIRPA": "Chief Chirpa",
+    "CHIEFNEBIT": "Chief Nebit",
+    "CHIRRUTIMWE": "Chirrut Imwe",
+    "CLONEWARSCHEWBACCA": "Clone Wars Chewbacca",
+    "COLONELSTARCK": "Colonel Starck",
+    "COMMANDERAHSOKA": "Commander Ahsoka Tano",
+    "COMMANDERLUKESKYWALKER": "Commander Luke Skywalker",
+    "COUNTDOOKU": "Count Dooku",
+    "CT210408": "CT-21-0408 Echo",
+    "CT5555": "CT-5555 Fives",
+    "CT7567": "CT-7567 Rex",
+    "DAKA": "Old Daka",
+    "DARKTROOPER": "Dark Trooper",
+    "DARTHBANE": "Darth Bane",
+    "DASHRENDAR": "Dash Rendar",
+    "DEATHTROOPERPERIDEA": "Death Trooper (Peridea)",
+    "DEDRAMEERO": "Dedra Meero",
+    "DIRECTORKRENNIC": "Director Krennic",
+    "DOCTORAPHRA": "Doctor Aphra",
+    "EETHKOTH": "Eeth Koth",
+    "EIGHTHBROTHER": "Eighth Brother",
+    "EMPERORSSHUTTLE": "Emperor's Shuttle",
+    "EPIXFINN": "Resistance Hero Finn",
+    "EPIXPOE": "Resistance Hero Poe",
+    "EWOKELDER": "Ewok Elder",
+    "EWOKSCOUT": "Ewok Scout",
+    "EZRABRIDGERS3": "Ezra Bridger (Exile)",
+    "EZRAEXILE": "Ezra Bridger (Exile)",
+    "FIFTHBROTHER": "Fifth Brother",
+    "FIRSTORDEREXECUTIONER": "First Order Executioner",
+    "FIRSTORDEROFFICERMALE": "First Order Officer",
+    "FIRSTORDERSPECIALFORCESPILOT": "First Order SF TIE Pilot",
+    "FIRSTORDERTIEPILOT": "First Order TIE Pilot",
+    "FIRSTORDERTROOPER": "First Order Stormtrooper",
+    "FOSITHTROOPER": "Sith Trooper",
+    "FULCRUMAHSOKA": "Ahsoka Tano (Fulcrum)",
+    "GAMORREANGUARD": "Gamorrean Guard",
+    "GARSAXON": "Gar Saxon",
+    "GENERALHUX": "General Hux",
+    "GENERALKENOBI": "General Kenobi",
+    "GENERALSYNDULLA": "General Syndulla",
+    "GEONOSIANBROODALPHA": "Geonosian Brood Alpha",
+    "GEONOSIANSOLDIER": "Geonosian Soldier",
+    "GEONOSIANSPY": "Geonosian Spy",
+    "GRANDADMIRALTHRAWN": "Grand Admiral Thrawn",
+    "GRANDMASTERYODA": "Grand Master Yoda",
+    "GREEFKARGA": "Greef Karga",
+    "HANSOLO": "Han Solo",
+    "HERMITYODA": "Hermit Yoda",
+    "HK47": "HK-47",
+    "HOTHHAN": "Captain Han Solo",
+    "HOTHLEIA": "Rebel Officer Leia Organa",
+    "HOTHREBELSCOUT": "Hoth Rebel Scout",
+    "HOTHREBELSOLDIER": "Hoth Rebel Soldier",
+    "HOUNDSTOOTH": "Hound's Tooth",
+    "IDENVERSIOEMPIRE": "Iden Versio",
+    "IG11": "IG-11",
+    "IG12": "IG-12 & Grogu",
+    "IG88": "IG-88",
+    "JEDIKNIGHTREVAN": "Jedi Knight Revan",
+    "JEDIKNIGHTLUKE": "Jedi Knight Luke Skywalker",
+    "JEDIMASTERKENOBI": "Jedi Master Kenobi",
+    "JEDIKNIGHTCAL": "Jedi Knight Cal Kestis",
+    "JEDIKNIGHTCONSULAR": "Jedi Consular",
+    "JOLEEBINDO": "Jolee Bindo",
+    "JUHANI": "Juhani",
+    "JYNERSO": "Jyn Erso",
+    "K2SO": "K-2SO",
+    "KIADIMUNDI": "Ki-Adi-Mundi",
+    "KITFISTO": "Kit Fisto",
+    "KUIIL": "Kuiil",
+    "KYLOREN": "Kylo Ren",
+    "KYLORENUNMASKED": "Kylo Ren (Unmasked)",
+    "L3_37": "L3-37",
+    "LOBOT": "Lobot",
+    "LORDVADER": "Lord Vader",
+    "LUKESKYWALKER": "Luke Skywalker (Farmboy)",
+    "MAGMATROOPER": "Magmatrooper",
+    "MARAJADE": "Mara Jade, The Emperor's Hand",
+    "MAUL": "Maul",
+    "MAULS7": "Maul",
+    "MERRIN": "Merrin",
+    "MILLENNIUMFALCON": "Han's Millennium Falcon",
+    "MISSIONVAO": "Mission Vao",
+    "MOTHERTALZIN": "Mother Talzin",
+    "NIGHTSISTERACOLYTE": "Nightsister Acolyte",
+    "NIGHTSISTERINITIATE": "Nightsister Initiate",
+    "NIGHTSISTERSPIRIT": "Nightsister Spirit",
+    "NIGHTSISTERZOMBIE": "Nightsister Zombie",
+    "NUTEGUNRAY": "Nute Gunray",
+    "OLDBENKENOBI": "Obi-Wan Kenobi (Old Ben)",
+    "PAO": "Pao",
+    "PAPLOO": "Paploo",
+    "PAZVIZSLA": "Paz Vizsla",
+    "POE": "Poe Dameron",
+    "POGGLETHELESSER": "Poggle the Lesser",
+    "PRINCESSKNEESAA": "Princess Kneesaa",
+    "PRINCESSLEIA": "Princess Leia",
+    "QIRA": "Qi'ra",
+    "QUIGONJINN": "Qui-Gon Jinn",
+    "R2D2_LEGENDARY": "R2-D2",
+    "R2D2": "R2-D2",
+    "RANGETROOPER": "Range Trooper",
+    "REY": "Rey (Scavenger)",
+    "REYJEDITRAINING": "Rey (Jedi Training)",
+    "REYGL": "Rey",
+    "ROSETICO": "Rose Tico",
+    "SABINEWRENS3": "Sabine Wren",
+    "SAVAGEOPRESS": "Savage Opress",
+    "SECOND_SISTER": "Second Sister",
+    "SEVENTH_SISTER": "Seventh Sister",
+    "SHORETROOPER": "Shoretrooper",
+    "SITHASSASSIN": "Sith Assassin",
+    "SITHMARAUDER": "Sith Marauder",
+    "SITHPALPATINE": "Sith Eternal Emperor",
+    "SNOWTROOPER": "Snowtrooper",
+    "STARKILLER": "Starkiller",
+    "STORMTROOPER": "Stormtrooper",
+    "SUNFAC": "Sun Fac",
+    "T3_M4": "T3-M4",
+    "TALIA": "Talia",
+    "TARFFUL": "Tarfful",
+    "TARONMALICOS": "Taron Malicos",
+    "TEEBO": "Teebo",
+    "THEMANDALORIAN": "The Mandalorian",
+    "THEMANDALORIANBESKARARMOR": "The Mandalorian (Beskar Armor)",
+    "TIEFIGHTERPILOT": "TIE Fighter Pilot",
+    "TRENCH": "Admiral Trench",
+    "TUSKENCHIEFTAIN": "Tusken Chieftain",
+    "TUSKENHUNTRESS": "Tusken Warrior",
+    "TUSKENRAIDER": "Tusken Raider",
+    "TUSKENSHAMAN": "Tusken Shaman",
+    "UGNAUGHT": "Ugnaught",
+    "URORRURRR": "URoRRuR'R'R",
+    "VANDORCHEWBACCA": "Vandor Chewbacca",
+    "VEERS": "General Veers",
+    "VISASMARR": "Visas Marr",
+    "WAMPA": "Wampa",
+    "WATTAMBOR": "Wat Tambor",
+    "WEDGEANTILLES": "Wedge Antilles",
+    "YOUNGCHEWBACCA": "Vandor Chewbacca",
+    "YOUNGHAN": "Young Han Solo",
+    "YOUNGLANDO": "Young Lando Calrissian",
+    "ZAALBAR": "Zaalbar",
+    "ZAMWESELL": "Zam Wesell",
+}
+
+DISPLAY_WORDS = {
+    "ADMINISTRATOR": "Administrator", "ADMIRAL": "Admiral", "AHSOKA": "Ahsoka", "ANAKIN": "Anakin",
+    "ARC": "ARC", "ARMORER": "Armorer", "BATCH": "Batch", "BATTLE": "Battle", "BLADE": "Blade",
+    "BOBA": "Boba", "BOOMADIER": "Boomadier", "CAPITAL": "Capital", "CAPTAIN": "Captain",
+    "CHEWBACCA": "Chewbacca", "CLONE": "Clone", "COMMANDER": "Commander", "CORUSCANT": "Coruscant",
+    "DARK": "Dark", "DARTH": "Darth", "DEATH": "Death", "DROID": "Droid", "EMPEROR": "Emperor",
+    "EXECUTOR": "Executor", "FINALIZER": "Finalizer", "FIRST": "First", "FLEET": "Fleet", "GENERAL": "General",
+    "GEONOSIAN": "Geonosian", "GRAND": "Grand", "GREAT": "Great", "GUARD": "Guard", "HOTH": "Hoth",
+    "HUNTER": "Hunter", "IMPERIAL": "Imperial", "JEDI": "Jedi", "KENOBI": "Kenobi", "KNIGHT": "Knight",
+    "LANDO": "Lando", "LEIA": "Leia", "LUKE": "Luke", "MANDALORIAN": "Mandalorian", "MASTER": "Master",
+    "MILLENNIUM": "Millennium", "MOFF": "Moff", "NIGHTSISTER": "Nightsister", "ORDER": "Order",
+    "PALPATINE": "Palpatine", "PILOT": "Pilot", "PRINCESS": "Princess", "REBEL": "Rebel", "REY": "Rey",
+    "SCION": "Scion", "SCOUT": "Scout", "SHUTTLE": "Shuttle", "SISTER": "Sister", "SITH": "Sith",
+    "SKYWALKER": "Skywalker", "SOLDIER": "Soldier", "SPECIAL": "Special", "STAR": "Star", "STARFIGHTER": "Starfighter",
+    "STORMTROOPER": "Stormtrooper", "SUPER": "Super", "SUPREME": "Supreme", "TANO": "Tano", "TIE": "TIE",
+    "TROOPER": "Trooper", "UNDERCOVER": "Undercover", "UNDERWORLD": "Underworld", "UNMASKED": "Unmasked",
+    "VADER": "Vader", "WARS": "Wars", "WING": "Wing", "WOOKIEE": "Wookiee", "YODA": "Yoda",
+}
 ROLE_OVERRIDES = {
     "Grand Moff Tarkin": ("debuffer", "Speed / Potency", "Speed", "Protection / Critical Damage", "Potency", ["speed", "potency", "survival"]),
     "Appo": ("raid attacker/support", "Speed / Critical Damage / Offense", "Speed", "Critical Damage", "Offense", ["speed", "offense", "crit"]),
@@ -616,7 +829,7 @@ def normalize_player_payload(payload: Any, metadata: dict[str, str]) -> list[Cha
             name = clean(first(raw, ["character_name", "current_character", "character", "unit", "unit_name"]))
             base = clean(first(raw, ["base_id", "baseId", "defId", "unitDefId"]))
             if not name:
-                name = metadata.get(norm_key(base), base or "Unknown")
+                name = metadata.get(norm_key(base), humanize_base_id(base))
             mod = parse_mod(raw, name)
             key = norm_key(name)
             if key not in by_name:
@@ -630,11 +843,57 @@ def normalize_player_payload(payload: Any, metadata: dict[str, str]) -> list[Cha
 def split_definition_id(value: Any) -> str:
     text = clean(value)
     return text.split(":", 1)[0] if text else ""
+
+def humanize_base_id(base_id: Any) -> str:
+    raw = split_definition_id(base_id).strip()
+    if not raw:
+        return "Unknown"
+
+    key = raw.upper()
+    if key in DISPLAY_NAME_OVERRIDES:
+        return DISPLAY_NAME_OVERRIDES[key]
+
+    key = re.sub(r"_S\d+$", "", key)
+    key = re.sub(r"_(GLE|GLEVENT|GLE_INHERIT|SPEEDERBIKERAID|EVENT|LEGENDARY).*$", "", key)
+    if key in DISPLAY_NAME_OVERRIDES:
+        return DISPLAY_NAME_OVERRIDES[key]
+
+    normalized = key.replace("_", "")
+    words: list[str] = []
+    word_keys = sorted(DISPLAY_WORDS, key=len, reverse=True)
+    i = 0
+    while i < len(normalized):
+        if normalized[i].isdigit():
+            j = i
+            while j < len(normalized) and normalized[j].isdigit():
+                j += 1
+            words.append(normalized[i:j])
+            i = j
+            continue
+
+        matched = None
+        for token in word_keys:
+            if normalized.startswith(token, i):
+                matched = token
+                break
+        if matched:
+            words.append(DISPLAY_WORDS[matched])
+            i += len(matched)
+            continue
+
+        j = i + 1
+        while j < len(normalized) and not any(normalized.startswith(token, j) for token in word_keys):
+            j += 1
+        chunk = normalized[i:j]
+        words.append(chunk[:1] + chunk[1:].lower())
+        i = j
+
+    return " ".join(words).replace("  ", " ").strip() or raw
 def parse_character(row: dict[str, Any], metadata: dict[str, str]) -> CharacterRecord:
     data = row.get("data") if isinstance(row.get("data"), dict) else row
     raw_base = first(data, ["defId", "baseId", "base_id", "definitionId", "unitDefId", "id"])
     base = split_definition_id(raw_base)
-    name = clean(first(data, ["name", "character_name", "unitName"])) or metadata.get(norm_key(base), base or "Unknown")
+    name = clean(first(data, ["name", "character_name", "unitName"])) or metadata.get(norm_key(base), humanize_base_id(base))
     gear = first(data, ["gear", "gearLevel", "gear_level", "currentTier"])
     relic_raw = first(data, ["relic", "relicLevel", "relic_level"])
     relic = parse_relic(relic_raw)
