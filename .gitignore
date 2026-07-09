@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Generated reports and personal exports
+*.xlsx
+~$*.xlsx
+data_exports/*.json
+data_exports/*.csv
+data_exports/*.xlsx
+
+# Local Comlink binaries/logs
+comlink/
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
